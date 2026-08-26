@@ -1,0 +1,30 @@
+{
+  "current_skill_coverage": {
+    "target_user": "毕业大学生，尤其是异地入职者",
+    "covered_workflows": [
+      "五险一金与税后工资的书面核实和首个发薪日对账",
+      "租房、押付、搬家、通勤和首月现金流草表",
+      "应急金与订阅清单整理",
+      "劳动合同试用期、竞业、IP、加班及其他附件的提问清单",
+      "异地入职的社保、公积金、医保和住房办理待确认事项"
+    ],
+    "outputs": ["事实/假设/待确认台账", "分阶段清单", "现金流草表", "升级路径"],
+    "safety": "不作法律税务财务结论，不索要敏感账户/证件，不替用户签约、付款或提交材料"
+  },
+  "uncovered_needs": {
+    "should_add_to_current_skill": [],
+    "intentionally_out_of_scope": [
+      "城市级实时缴费比例、个税计算器和待遇结论",
+      "劳动争议代理、合同改写或代签",
+      "房源真实性调查、租赁签约和付款执行"
+    ],
+    "possible_future_topics": []
+  },
+  "new_candidate_skills": [],
+  "merge_recommendations": [],
+  "split_recommendations": [],
+  "hermes_decision": {
+    "decision": "accept-current-only",
+    "rationale": "三个队列主题共享毕业生入职过渡期、同一份用户输入和同一安全边界；拆分会重复收集信息并削弱首月现金流与合同核对的交叉检查。"
+  }
+}
